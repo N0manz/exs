@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .container {
+            display: flex;
+            flex-direction: row;
+            color: red;
+            }
+
+            @media (max-width: 767px) {
+            .container {
+                flex-direction: column;
+                color: green;
+            }
+            }
+        </style>
+
+        <meta name="viewport">
+    </head>
+
+    <body>
+        <div class="container">
+            Контент карточки
+        </div>
+
+    </body>
+</html>
+
+<!--
+Desktop-first меняет css относительно ширины, на компе лучше строка, на телефоне - колонка
+-->

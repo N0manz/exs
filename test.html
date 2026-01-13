@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .containerX{
+            max-width: 1200px;
+            margin: 0 auto
+        }
+
+        .menu{
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .wrapper{
+            display: flex;
+            gap: 20px;
+        }
+        .box{
+            flex: 1;
+            background-color: red;
+            padding: 20px;
+        }
+
+        .card{
+            position: relative;
+            width: 200px;
+            padding: 30px;
+        }
+
+        .badge{
+            position: absolute;
+            width: 20px;
+            top: 0;
+            right: 0;
+            background-color: red;
+        }
+
+        .containerY{
+            display: flex;
+            flex-direction: row;
+            background-color: green;
+        }
+
+        @media (max-width: 768px) {
+            .containerY {
+                flex-direction: column;
+                background-color: red;
+            }
+        }
+
+        .btn{
+            background-color: blue;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .btn:hover{
+            background-color: green;
+            transform: scale(1.05);
+        }
+    </style>
+    
+    <meta name="viewport" content="width=device-width">
+</head>
+
+<body>
+    <form action="#" method="post">
+
+        <label class="username" for="username">Введите имя</label>
+        <input type="text", id="username", required/>
+
+        <label class="email" for="email">Введите почту</label>
+        <input type="email", id="email", required/>
+
+        <button type="submit">тык</button>
+    </form>
+
+    <div class="containerX">
+        коньтент
+    </div>
+
+    <nav class="menu">
+            <a href="#"> А</a>
+            <a href="#"> могут</a>
+            <a href="#"> ли</a>
+            <a href="#"> червячки</a>
+            <a href="#"> слизарио</a>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-4">Колонка 1</div>
+            <div class="col-12 col-md-6 col-lg-4">Колонка 2</div>
+            <div class="col-12 col-md-6 col-lg-4">Колонка 3</div>
+        </div>
+    </div>
+
+    <div class="card p-3 text-center bg-primary ">
+                <h5>Карточка</h5>
+                Контент
+    </div>
+
+    <div class="wrapper">
+        <div class="box">1</div>
+        <div class="box">1</div>
+        <div class="box">1</div>
+    </div>
+
+    <div class="card">
+        карточка
+        <div class="badge"> 1</div>
+    </div>
+
+    <div class="containerY">
+        пенис
+    </div>
+
+    <button class="btn">тык</button>
+</body>
+</html>
